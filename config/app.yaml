@@ -1,0 +1,8 @@
+env: test
+
+service:
+  baseUrl: https://apps.qualiadept.eu/hapifyme
+
+timeouts:
+  connection: 30
+  read: 60

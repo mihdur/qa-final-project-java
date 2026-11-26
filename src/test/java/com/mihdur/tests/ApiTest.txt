@@ -1,0 +1,12 @@
+TEST: Verify GET /todos/1
+
+Arrange:
+- Set endpoint to https://jsonplaceholder.typicode.com/todos/1
+
+Act:
+- Send GET request
+
+Assert:
+- Verify response status code is 200
+- Verify response contains field "title"
+- Verify "title" is not empty
